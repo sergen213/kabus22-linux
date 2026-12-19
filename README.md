@@ -1,5 +1,7 @@
 # Kabus22 Linux
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X4J02COYWB)
+
 A native Linux engine, installer, launcher and updater for the Turkish game **Kabus 22**, which runs your own original game files without Wine.
 
 ## What it is
